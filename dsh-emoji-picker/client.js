@@ -25,6 +25,7 @@ window.__ModuleLoader__.load({
       'category.sad': '难过',
       'category.cheer': '加油',
       'category.funny': '搞怪',
+      'category.flirty': '暧昧',
       'category.kaomoji': '颜文字',
       'item.insert': '插入表情：{name}',
       'notice.inserted': '已插入 {symbol} {name}',
@@ -47,6 +48,7 @@ window.__ModuleLoader__.load({
       'category.sad': 'Sad',
       'category.cheer': 'Cheer',
       'category.funny': 'Goofy',
+      'category.flirty': 'Flirty',
       'category.kaomoji': 'Kaomoji',
       'item.insert': 'Insert emoji: {name}',
       'notice.inserted': 'Inserted {symbol} {name}',
@@ -63,6 +65,7 @@ window.__ModuleLoader__.load({
           ['😊', '微笑', 'smile'],
           ['😂', '笑哭', 'tears of joy'],
           ['❤️', '红心', 'red heart'],
+          ['🥵', '燥热', 'hot face'],
           ['🔥', '火', 'fire'],
           ['👍', '赞', 'thumbs up'],
           ['🎉', '庆祝', 'party popper'],
@@ -84,6 +87,13 @@ window.__ModuleLoader__.load({
           ['😡', '生气', 'enraged face'],
           ['🥳', '派对脸', 'partying face'],
           ['🌙', '月亮', 'crescent moon'],
+          ['😳', '脸红', 'flushed face'],
+          ['🥺', '委屈', 'pleading face'],
+          ['🤭', '偷笑', 'face with hand over mouth'],
+          ['🫠', '融化', 'melting face'],
+          ['🫶', '比心', 'heart hands'],
+          ['🥹', '感动', 'face holding back tears'],
+          ['🫣', '偷看', 'face with peeking eye'],
         ],
       },
       {
@@ -114,6 +124,14 @@ window.__ModuleLoader__.load({
           ['😺', '开心猫', 'grinning cat'],
           ['🎂', '蛋糕', 'birthday cake'],
           ['🍀', '四叶草', 'four leaf clover'],
+          ['🤭', '偷笑', 'face with hand over mouth'],
+          ['😉', '眨眼', 'winking face'],
+          ['😌', '满足', 'relieved face'],
+          ['🥹', '感动', 'face holding back tears'],
+          ['🫢', '惊喜捂嘴', 'face with open eyes and hand over mouth'],
+          ['☺️', '暖暖笑', 'smiling face'],
+          ['😸', '笑猫', 'grinning cat with smiling eyes'],
+          ['😻', '花痴猫', 'heart-eyes cat'],
         ],
       },
       {
@@ -144,6 +162,14 @@ window.__ModuleLoader__.load({
           ['🌹', '玫瑰', 'rose'],
           ['💐', '花束', 'bouquet'],
           ['🌸', '樱花', 'cherry blossom'],
+          ['🫶', '比心', 'heart hands'],
+          ['❤️‍🔥', '燃烧的心', 'heart on fire'],
+          ['🖤', '黑心', 'black heart'],
+          ['💌', '情书', 'love letter'],
+          ['💟', '心形装饰', 'heart decoration'],
+          ['🎀', '蝴蝶结', 'ribbon'],
+          ['🦋', '蝴蝶', 'butterfly'],
+          ['🍫', '巧克力', 'chocolate bar'],
         ],
       },
       {
@@ -172,6 +198,16 @@ window.__ModuleLoader__.load({
           ['🙊', '捂嘴', 'speak-no-evil monkey'],
           ['🤯', '脑子爆炸', 'exploding head'],
           ['💤', '睡觉', 'zzz'],
+          ['😶', '无话可说', 'face without mouth'],
+          ['🫤', '斜嘴脸', 'face with diagonal mouth'],
+          ['🫥', '虚线脸', 'dotted line face'],
+          ['🤥', '撒谎脸', 'lying face'],
+          ['🥱', '打哈欠', 'yawning face'],
+          ['😮‍💨', '叹气', 'face exhaling'],
+          ['🤢', '恶心', 'nauseated face'],
+          ['🤮', '想吐', 'face vomiting'],
+          ['🤧', '打喷嚏', 'sneezing face'],
+          ['🤒', '生病', 'face with thermometer'],
         ],
       },
       {
@@ -200,6 +236,16 @@ window.__ModuleLoader__.load({
           ['🥶', '冷脸', 'cold face'],
           ['😨', '害怕', 'fearful face'],
           ['🙁', '微皱眉', 'slightly frowning face'],
+          ['🥲', '强颜欢笑', 'smiling face with tear'],
+          ['😧', '痛苦', 'anguished face'],
+          ['😦', '错愕', 'frowning face with open mouth'],
+          ['😯', '愣住', 'hushed face'],
+          ['😲', '震惊', 'astonished face'],
+          ['☔', '雨伞', 'umbrella with rain drops'],
+          ['💧', '水滴', 'droplet'],
+          ['🫂', '拥抱安慰', 'people hugging'],
+          ['😾', '不悦猫', 'pouting cat'],
+          ['🙍', '皱眉的人', 'person frowning'],
         ],
       },
       {
@@ -230,6 +276,14 @@ window.__ModuleLoader__.load({
           ['🌈', '彩虹', 'rainbow'],
           ['☀️', '太阳', 'sun'],
           ['🌻', '向日葵', 'sunflower'],
+          ['🥳', '庆祝脸', 'partying face'],
+          ['🫡', '敬礼', 'saluting face'],
+          ['👑', '皇冠', 'crown'],
+          ['🎯', '正中靶心', 'bullseye'],
+          ['⚡', '闪电', 'high voltage'],
+          ['💥', '爆发', 'collision'],
+          ['📣', '加油喇叭', 'megaphone'],
+          ['💎', '钻石', 'gem stone'],
         ],
       },
       {
@@ -260,6 +314,52 @@ window.__ModuleLoader__.load({
           ['😇', '天使', 'smiling face with halo'],
           ['🤠', '牛仔', 'cowboy hat face'],
           ['😺', '开心猫', 'grinning cat'],
+          ['🤭', '偷笑', 'face with hand over mouth'],
+          ['🤫', '嘘', 'shushing face'],
+          ['🫥', '隐身脸', 'dotted line face'],
+          ['🫠', '融化脸', 'melting face'],
+          ['😸', '眯眼笑猫', 'grinning cat with smiling eyes'],
+          ['😻', '花痴猫', 'heart-eyes cat'],
+          ['🦖', '小恐龙', 'T-Rex'],
+          ['🦥', '树懒', 'sloth'],
+        ],
+      },
+      {
+        id: 'flirty',
+        labelKey: 'category.flirty',
+        items: [
+          ['🥵', '燥热', 'hot face'],
+          ['😳', '脸红', 'flushed face'],
+          ['🫠', '融化', 'melting face'],
+          ['🫦', '咬唇', 'biting lip'],
+          ['🤤', '流口水', 'drooling face'],
+          ['😵‍💫', '晕头转向', 'face with spiral eyes'],
+          ['🥴', '微醺', 'woozy face'],
+          ['😏', '坏笑', 'smirking face'],
+          ['😈', '恶魔笑', 'smiling face with horns'],
+          ['🤭', '捂嘴偷笑', 'face with hand over mouth'],
+          ['🫣', '偷看', 'face with peeking eye'],
+          ['🫢', '捂嘴惊讶', 'face with open eyes and hand over mouth'],
+          ['💋', '唇印', 'kiss mark'],
+          ['👄', '嘴唇', 'mouth'],
+          ['👅', '舌头', 'tongue'],
+          ['💦', '汗滴', 'sweat droplets'],
+          ['❤️‍🔥', '燃烧的心', 'heart on fire'],
+          ['🫶', '比心', 'heart hands'],
+          ['😚', '闭眼亲亲', 'kissing face with closed eyes'],
+          ['😘', '飞吻', 'face blowing a kiss'],
+          ['🥰', '幸福', 'smiling face with hearts'],
+          ['😍', '花痴', 'heart-eyes'],
+          ['🌶️', '辣椒', 'hot pepper'],
+          ['🍑', '桃子', 'peach'],
+          ['🍆', '茄子', 'eggplant'],
+          ['🍒', '樱桃', 'cherries'],
+          ['🍓', '草莓', 'strawberry'],
+          ['🍷', '红酒', 'wine glass'],
+          ['🥂', '碰杯', 'clinking glasses'],
+          ['🍫', '巧克力', 'chocolate bar'],
+          ['🖤', '黑心', 'black heart'],
+          ['🫧', '泡泡', 'bubbles'],
         ],
       },
       {
@@ -471,6 +571,7 @@ window.__ModuleLoader__.load({
   gap: 2px;
   align-content: start;
 }
+.dsep-grid + .dsep-grid { margin-top: 2px; }
 .dsep-emoji {
   box-sizing: border-box;
   min-width: 0;
@@ -755,9 +856,14 @@ window.__ModuleLoader__.load({
           if (active === 'recent' && recent.length === 0) active = 'popular'
           if (!tabs.some((tab) => tab.id === active)) active = tabs[0].id
           const activeCategory = CATEGORIES.find((category) => category.id === active)
-          const items = active === 'recent'
+          const sourceItems = active === 'recent'
             ? recent.map((symbol) => EMOTICON_BY_SYMBOL.get(symbol)).filter(Boolean)
             : (activeCategory ? activeCategory.items : [])
+          // Single-cell emoji and half-row kaomoji get separate grids. In
+          // "最近" this keeps an emoji from sharing a ragged row with a wide
+          // kaomoji; every type starts from the left edge on its own line.
+          const emojiItems = sourceItems.filter((item) => !item.wide)
+          const wideItems = sourceItems.filter((item) => item.wide)
 
           let footerText = t('panel.hint')
           let footerClass = 'dsep-foot'
@@ -781,6 +887,19 @@ window.__ModuleLoader__.load({
             const buttons = event.currentTarget.parentElement?.querySelectorAll('[role="tab"]')
             buttons?.[next]?.focus()
           }
+
+          const renderEmoji = (item) => h('button', {
+            key: item.symbol,
+            type: 'button',
+            className: 'dsep-emoji',
+            'data-dsep-emoji': item.symbol,
+            'data-wide': item.wide ? 'true' : 'false',
+            disabled: !editable,
+            title: nameOf(item),
+            'aria-label': t('item.insert', { name: nameOf(item) }),
+            onMouseDown: preventFocus,
+            onClick: () => insertEmoji(item),
+          }, item.symbol)
 
           return h('div', {
             ref: panelRef,
@@ -816,19 +935,9 @@ window.__ModuleLoader__.load({
           h('div', {
             className: 'dsep-body', id: 'dsep-grid', role: 'tabpanel',
             'aria-labelledby': 'dsep-tab-' + active,
-          }, h('div', { className: 'dsep-grid' },
-            items.map((item) => h('button', {
-              key: item.symbol,
-              type: 'button',
-              className: 'dsep-emoji',
-              'data-dsep-emoji': item.symbol,
-              'data-wide': item.wide ? 'true' : 'false',
-              disabled: !editable,
-              title: nameOf(item),
-              'aria-label': t('item.insert', { name: nameOf(item) }),
-              onMouseDown: preventFocus,
-              onClick: () => insertEmoji(item),
-            }, item.symbol)))),
+          },
+          emojiItems.length > 0 ? h('div', { key: 'emoji', className: 'dsep-grid' }, emojiItems.map(renderEmoji)) : null,
+          wideItems.length > 0 ? h('div', { key: 'wide', className: 'dsep-grid dsep-grid-wide' }, wideItems.map(renderEmoji)) : null),
           h('div', { className: footerClass, role: 'status', 'aria-live': 'polite' }, footerText))
         }
 

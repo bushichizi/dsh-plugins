@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Emoji picker",
-    "description": "Adds a smiley button to the composer tool row. Open the categorized panel (Popular, Happy, Love, Over it, Sad, Cheer, Goofy and Kaomoji), then click an emoji to insert its text characters at the caret; recently used emoji are remembered. Inserted content is ordinary text and is not sent automatically; the plugin makes no network access or model calls and uploads or stores no images."
+    "description": "Adds a smiley button to the composer tool row. Open the categorized panel (Popular, Happy, Love, Over it, Sad, Cheer, Goofy, Flirty and Kaomoji), then click an emoji to insert its text characters at the caret; recently used emoji are remembered. Inserted content is ordinary text and is not sent automatically; the plugin makes no network access or model calls and uploads or stores no images."
   }
 }

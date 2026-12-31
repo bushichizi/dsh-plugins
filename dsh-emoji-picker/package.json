@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-emoji-picker",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "Adds an emoji picker to the message composer that inserts text emoji at the caret and remembers recently used ones.",
