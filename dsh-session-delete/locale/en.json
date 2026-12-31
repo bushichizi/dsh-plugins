@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Permanent session delete",
+    "description": "Adds Delete session permanently to the right-click menu of a session. A warning dialog states that the session, its subagent and side-chat descendants, and their stored history will be removed permanently and that running work will be stopped. Only the device owner can confirm the action; turn the plugin off to remove the menu entry."
+  }
+}
